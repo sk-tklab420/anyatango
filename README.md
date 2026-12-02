@@ -1,17 +1,14 @@
-# SUMI
+# あにゃたんご。
 
-Android用SUMIのAPK配布・更新履歴です。
+AndroidアプリのAPK配布・更新履歴です。旧SUMIから改名しました。
 
-- [ダウンロードとインストール手順](https://chichanso666-ai.github.io/sumi/install.html)
-- [バージョン一覧・変更内容](https://github.com/chichanso666-ai/sumi/releases)
-- [固定QR（PNG）](https://chichanso666-ai.github.io/sumi/SUMI-install-QR.png) / [印刷用SVG](https://chichanso666-ai.github.io/sumi/SUMI-install-QR.svg)
+- [ダウンロードとインストール手順](https://sk-tklab420.github.io/anyatango/install.html)
+- [バージョン一覧・変更内容](https://github.com/sk-tklab420/anyatango/releases)
+- [QR画像（PNG）](https://sk-tklab420.github.io/anyatango/ANYATANGO-install-QR.png) / [印刷用SVG](https://sk-tklab420.github.io/anyatango/ANYATANGO-install-QR.svg)
 
-現在は検証版です。動作確認の範囲と未確認事項は各リリースの説明を確認してください。
+現在は検証版です。確認済みの範囲は各リリースの説明をご覧ください。
 APKをダウンロードして開き、Android標準のインストーラーでインストール・更新できます。
+既存のSUMIとは同じ署名・アプリIDで、通常は設定を引き継いで上書き更新できます。
+アプリ内表示はVer 1.0、更新用の内部番号は249です。
 
-## 更新
-
-同じ署名・アプリIDのSUMIは、通常、保存した設定を引き継いで更新できます。
-エラーになる場合は表示内容を確認してください。設定を残す場合、アンインストールはしないでください。
-
-このリポジトリは配布用です。アプリの開発ソース、署名鍵、実機の診断ログは含みません。
+このリポジトリは配布専用です。開発ソース、署名鍵、端末の診断ログは公開しません。
