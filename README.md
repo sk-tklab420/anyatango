@@ -4,6 +4,7 @@ Android用SUMIのAPK配布・更新履歴です。
 
 - [ダウンロードとインストール手順](https://chichanso666-ai.github.io/sumi/install.html)
 - [バージョン一覧・変更内容](https://github.com/chichanso666-ai/sumi/releases)
+- [固定QR（PNG）](https://chichanso666-ai.github.io/sumi/SUMI-install-QR.png) / [印刷用SVG](https://chichanso666-ai.github.io/sumi/SUMI-install-QR.svg)
 
 現在は検証版です。動作確認の範囲と未確認事項は各リリースの説明を確認してください。
 APKをダウンロードして開き、Android標準のインストーラーでインストール・更新できます。
