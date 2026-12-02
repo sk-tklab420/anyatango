@@ -1,1 +1,6 @@
-{"application":"jp.puchicli.app.checkinfix","purpose":"SUMI-public-distribution","schema":1}
+{
+  "application": "jp.puchicli.app.checkinfix",
+  "purpose": "ANYATANGO-public-distribution",
+  "schema": 1,
+  "displayName": "あにゃたんご。"
+}
