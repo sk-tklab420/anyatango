@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0e0c"><meta name="description" content="SUMIのAndroidアプリをダウンロード。インストールと更新の手順をご案内します。">
+<title>SUMI — ダウンロード</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0e0c;--panel:#151b17;--ink:#f3f7f3;--muted:#aab8ae;--green:#9af7ac;--line:#2c3a30}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:680px;margin:auto;padding:40px 24px 48px}header{display:flex;align-items:center;gap:14px;font-size:24px;font-weight:750;letter-spacing:.14em}.mark{width:48px;height:48px;border-radius:12px;background:var(--green);padding:7px}h1{font-size:clamp(34px,7vw,48px);line-height:1.3;letter-spacing:-.04em;margin:48px 0 16px}h2{font-size:20px;margin:0 0 14px}p{margin:0 0 16px}.muted{color:var(--muted)}.download{padding:26px;background:var(--panel);border:1px solid var(--line);border-radius:20px;margin:30px 0}.meta{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0 0 20px;color:var(--muted)}a{color:var(--green);text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid white;outline-offset:5px}.button{display:block;text-align:center;background:var(--green);color:#112217;padding:15px 18px;border-radius:12px;text-decoration:none;font-weight:750}.button[aria-disabled="true"]{background:#334c38;color:#c6d4c9;cursor:default}.note{font-size:14px;margin:14px 0 0;color:var(--muted)}section{border-top:1px solid var(--line);padding:26px 0}ol{margin:0;padding-left:24px}li{padding:4px 0 8px}strong{font-weight:700}details{padding:12px 0}summary{cursor:pointer;font-weight:650}details p{padding-top:12px;color:var(--muted)}footer{font-size:14px;color:var(--muted);padding-top:20px;border-top:1px solid var(--line)}#state{min-height:26px}.hidden{display:none}@media(min-width:700px){main{padding-top:64px}.download{padding:30px}}
+</style>
+</head>
+<body><main>
+<header><svg class="mark" viewBox="0 0 108 108" aria-hidden="true"><path fill="#102217" d="M80,24 C78,39 34,40 39,48 C43,54 77,53 75,66 C73,80 46,82 26,85 C29,72 61,72 60,65 C59,59 29,59 30,47 C31,33 61,30 80,24 Z"/></svg>SUMI</header>
+<h1>SUMIを、端末へ。</h1>
+<p class="muted">Android用アプリのダウンロードと、<br>インストール・更新のご案内。</p>
+<div class="download">
+<div class="meta"><span>Android 8.0以降</span><span id="version">最新版を確認中</span></div>
+<a id="download" class="button" aria-disabled="true">APKを確認中</a>
+<p id="state" class="note" aria-live="polite">配布されているバージョンを確認しています。</p>
+<p class="note">現在は検証版です。自動チェックインなど、動作確認中の機能があります。確認できた範囲はバージョン一覧をご覧ください。</p>
+<p class="note">ダウンロード後、端末の通知または「ダウンロード」フォルダからAPKを開いてください。</p>
+</div>
+<section><h2>はじめて使うとき</h2><ol>
+<li>「APKをダウンロード」を押します。</li>
+<li>保存したAPKを開き、端末の案内に従ってインストールします。必要な場合は、使用したブラウザやファイルアプリの「この提供元のアプリを許可」を有効にします。</li>
+<li>SUMIを開き、設定からユーザー補助と、他のアプリの上に表示する権限を有効にします。予約起動を使う場合は通知やアラームの許可も確認します。</li>
+</ol></section>
+<section><h2>更新するとき</h2><p>新しいAPKをダウンロードして開き、「更新」を選びます。同じ署名・アプリIDのSUMIは、通常、設定を引き継いで更新できます。</p><p class="muted">エラーになる場合は、表示された内容を確認してください。設定を残したい場合は、アンインストールせずにご連絡ください。</p><a id="history" class="hidden">これまでのバージョン・変更内容</a></section>
+<section><h2>インストールについて</h2>
+<details><summary>ダウンロードしてもインストールが始まらない</summary><p>ダウンロードだけではインストールされません。端末の通知、ブラウザのダウンロード一覧、またはファイルアプリからAPKを開いてください。</p></details>
+<details><summary>ユーザー補助が有効にできない</summary><p>端末によっては、SUMIのアプリ情報にあるメニューから「制限付き設定を許可」した後、ユーザー補助の設定でSUMIを選ぶ必要があります。項目名や場所は機種によって異なります。</p></details>
+<details><summary>QRは更新のたびに変わる？</summary><p>この案内ページへのQRはそのまま使えます。ここから、その時点で配布している最新版をダウンロードできます。</p></details>
+</section>
+<footer>SUMI · Android</footer>
+</main>
+<script>
+(() => {
+  'use strict';
+  const button=document.getElementById('download'),state=document.getElementById('state'),version=document.getElementById('version'),history=document.getElementById('history');
+  button.addEventListener('click',event=>{if(button.getAttribute('aria-disabled')==='true')event.preventDefault();});
+  const owner=location.hostname.endsWith('.github.io')?location.hostname.slice(0,-10):'';
+  const repo=location.pathname.split('/').filter(Boolean)[0]||'';
+  const valid=/^[a-z\d][a-z\d-]*$/i.test(owner)&&/^[\w.-]+$/.test(repo)&&repo!=='install.html';
+  function unavailable(message){version.textContent='ダウンロード準備中';button.textContent='まだダウンロードできません';state.textContent=message;}
+  if(!valid){unavailable('公開後、このページに最新版のAPKが表示されます。');return;}
+  const base=`https://github.com/${owner}/${repo}`;
+  history.href=base+'/releases';history.classList.remove('hidden');
+  // Keep downloads usable when the unauthenticated metadata API is unavailable.
+  button.href=base+'/releases/latest/download/SUMI.apk';button.textContent='APKをダウンロード';button.removeAttribute('aria-disabled');
+  version.textContent='最新版';state.textContent='公開されている最新版のAPKをダウンロードします。';
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),10000);
+  fetch(`https://api.github.com/repos/${owner}/${repo}/releases/latest`,{signal:controller.signal,headers:{Accept:'application/vnd.github+json'}})
+    .then(async response=>{if(!response.ok)throw new Error('release unavailable');return response.json();})
+    .then(release=>{
+      if(release.draft||release.prerelease)throw new Error('not a public stable release');
+      const asset=Array.isArray(release.assets)?release.assets.find(item=>item.name==='SUMI.apk'):null;
+      if(!asset||typeof asset.browser_download_url!=='string')throw new Error('APK unavailable');
+      const url=new URL(asset.browser_download_url);
+      if(url.origin!=='https://github.com'||!url.pathname.toLowerCase().startsWith(`/${owner}/${repo}/releases/download/`.toLowerCase()))throw new Error('unexpected download source');
+      version.textContent=typeof release.tag_name==='string'?release.tag_name:'最新版';
+      button.href=url.href;button.textContent='APKをダウンロード';button.removeAttribute('aria-disabled');
+      state.textContent='Android標準のインストーラーでインストールできます。';
+    }).catch(()=>{state.textContent='バージョン情報を取得できませんでした。最新版のダウンロードは上のボタン、配布状況は下のバージョン一覧から確認できます。';})
+    .finally(()=>clearTimeout(timer));
+})();
+</script></body></html>
